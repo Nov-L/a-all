@@ -1,0 +1,4 @@
+DrissionPage>=3.2.35,<4
+streamlit>=1.35
+plotly>=5.20
+pandas>=2.0
